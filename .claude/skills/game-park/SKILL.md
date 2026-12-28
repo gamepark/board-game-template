@@ -17,7 +17,7 @@ Load only the reference you need for the task:
 | Bot: evaluation, search, arena, learning from human games | `references/bot.md` |
 | Table layout, locators, buttons, drag and drop, animations, panels, logs, scoring | `references/front.md` |
 | Headers, help dialogs, tutorial, translations, typography | `references/texts.md` |
-| Images, icons, rulebook PDFs, sounds (material shadows: `scripts/shadow.py`) | `references/assets.md` |
+| Images, icons, images of the game options, rulebook PDFs, sounds (material shadows: `scripts/shadow.py`) | `references/assets.md` |
 | Putting the developer in a given state, bug reports, deploys | `references/debugging.md` |
 
 Every Game Park game is open source on `github.com/gamepark/<name>`, and is often cloned next to the
