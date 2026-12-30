@@ -114,34 +114,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@datadog/browser-core@npm:7.19.0":
-  version: 7.19.0
-  resolution: "@datadog/browser-core@npm:7.19.0"
+"@datadog/browser-core@npm:7.22.0":
+  version: 7.22.0
+  resolution: "@datadog/browser-core@npm:7.22.0"
   dependencies:
-    "@datadog/js-core": "npm:0.0.23"
-  checksum: 10c0/d6c8c61acc79d9b9d26fab02b21a07da32546017d55f58125c0f54e7967a658f7c1f91070205a8368a719e8357749ea462404076d5f346e9a7960cb2f060b4a2
+    "@datadog/js-core": "npm:0.0.26"
+  checksum: 10c0/519368c3d96800cb4fc48758d6edabd83119b28ba8856cf354522aa9121785fb33e54b0a8945e4375c4f0ac9442181a67c411c0cef14a04099fd3ec7531830e2
   languageName: node
   linkType: hard
 
-"@datadog/browser-logs@npm:^7.19.0":
-  version: 7.19.0
-  resolution: "@datadog/browser-logs@npm:7.19.0"
+"@datadog/browser-logs@npm:^7.22.0":
+  version: 7.22.0
+  resolution: "@datadog/browser-logs@npm:7.22.0"
   dependencies:
-    "@datadog/browser-core": "npm:7.19.0"
-    "@datadog/js-core": "npm:0.0.23"
+    "@datadog/browser-core": "npm:7.22.0"
+    "@datadog/js-core": "npm:0.0.26"
   peerDependencies:
-    "@datadog/browser-rum": 7.19.0
+    "@datadog/browser-rum": 7.22.0
   peerDependenciesMeta:
     "@datadog/browser-rum":
       optional: true
-  checksum: 10c0/ca1c92e8ef555dcabd713377005ec45a9ef9149055959c4f078c1fda57d6f5b345ad33fb6f349e73ce07681b0d05073bd86c6afe38d878ba9ef2366e2ed8d63e
+  checksum: 10c0/0c77de7a7c3f772f20a0d0fc501e433eca2d7b8f0e2a9071120c608b875e2b9b1fe698e90a1b18457037fd72748a5d6ad3066a39cee1254ca8733ee32b12f6f2
   languageName: node
   linkType: hard
 
-"@datadog/js-core@npm:0.0.23":
-  version: 0.0.23
-  resolution: "@datadog/js-core@npm:0.0.23"
-  checksum: 10c0/322d901d3b7f64dcf8673c598b12d38678463d0ed4ec6d15e31e44e7ff2c8c108ba9a9d74353108b72f55361562f99a774af1436e729e04116dfa5f710777f7b
+"@datadog/js-core@npm:0.0.26":
+  version: 0.0.26
+  resolution: "@datadog/js-core@npm:0.0.26"
+  checksum: 10c0/46c47d32db55a2503e0f77c7f1ef1bb16b9f6fb1b7335e078c31dfabc44a4b9284bfdfcc90ab26251f1a09f9363acbf63323276b90d6e99517b40e49dcc683da
   languageName: node
   linkType: hard
 
@@ -387,12 +387,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@gamepark/api-types@npm:^1.0.5":
-  version: 1.0.5
-  resolution: "@gamepark/api-types@npm:1.0.5"
+"@gamepark/api-types@npm:^1.0.6":
+  version: 1.0.6
+  resolution: "@gamepark/api-types@npm:1.0.6"
   peerDependencies:
     "@trpc/server": ^11.8.0
-  checksum: 10c0/2155cbf054fab2540cdf38f80e41dda1f3e71b5267455563836670e8b2e49af2c3b0d30dc11465f305c894ac400a1dce2fa3d235d9d79116c61bf604f57dfd98
+  checksum: 10c0/f17027ff21bf09745611cf6cddbce80f39ef80b4972910940df208bc7e10092db3cbcc94c2c0b77a2855490427816a41e59f78bb2a4ff1b2914ced80ea1fa938
   languageName: node
   linkType: hard
 
@@ -415,8 +415,8 @@ __metadata:
     "@fortawesome/free-regular-svg-icons": "npm:^7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:^7.3.1"
     "@fortawesome/react-fontawesome": "npm:^3.5.0"
-    "@gamepark/react-game": "npm:~7.10.7"
-    "@gamepark/rules-api": "npm:~7.10.1"
+    "@gamepark/react-game": "npm:~7.11.0"
+    "@gamepark/rules-api": "npm:~7.11.0"
     "@types/node": "npm:^26.6.11"
     "@types/react": "npm:^19.3.3"
     "@types/react-dom": "npm:^19.3.0"
@@ -438,7 +438,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@gamepark/game-template@workspace:rules"
   dependencies:
-    "@gamepark/rules-api": "npm:~7.10.1"
+    "@gamepark/rules-api": "npm:~7.11.0"
     es-toolkit: "npm:^1.53.2"
     typescript: "npm:^7.0.2"
     vite: "npm:^8.4.1"
@@ -449,18 +449,18 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@gamepark/react-client@npm:^7.10.6":
-  version: 7.10.6
-  resolution: "@gamepark/react-client@npm:7.10.6"
+"@gamepark/react-client@npm:^7.11.0":
+  version: 7.11.0
+  resolution: "@gamepark/react-client@npm:7.11.0"
   dependencies:
-    "@gamepark/api-types": "npm:^1.0.5"
-    "@reduxjs/toolkit": "npm:^2.16.0"
-    "@tanstack/react-query": "npm:^5.108.4"
-    "@trpc/client": "npm:^11.35.1"
-    "@trpc/react-query": "npm:^11.35.1"
-    "@trpc/server": "npm:^11.35.1"
+    "@gamepark/api-types": "npm:^1.0.6"
+    "@reduxjs/toolkit": "npm:^2.17.0"
+    "@tanstack/react-query": "npm:^5.109.0"
+    "@trpc/client": "npm:^11.37.2"
+    "@trpc/react-query": "npm:^11.37.2"
+    "@trpc/server": "npm:^11.37.2"
     assert: "npm:^2.1.0"
-    immer: "npm:^11.2.14"
+    immer: "npm:^11.2.26"
     pusher-js: "npm:^8.6.0"
     redux: "npm:^5.0.1"
     superjson: "npm:^2.2.7"
@@ -469,26 +469,26 @@ __metadata:
     es-toolkit: ^1.44.0
     react: ^19.2.4
     react-redux: ^9.2.0
-  checksum: 10c0/364b1e912ffa663cc0940781b1cec5580c9071a5879ff88a776441ec7be055f68e8dd1753716b15ef5eefe879dce60802d98d418ef10ba682ed82ab71e11a643
+  checksum: 10c0/e77f03ffc809546fb06adab3c0e94aae739b4c65fcdc74fffce3cb687683197a8a9c2be38d3c141019e8ddd889c3e2190c59f52e065ee72cfe1477924b73b9cc
   languageName: node
   linkType: hard
 
-"@gamepark/react-game@npm:~7.10.7":
-  version: 7.10.7
-  resolution: "@gamepark/react-game@npm:7.10.7"
+"@gamepark/react-game@npm:~7.11.0":
+  version: 7.11.0
+  resolution: "@gamepark/react-game@npm:7.11.0"
   dependencies:
-    "@datadog/browser-logs": "npm:^7.19.0"
+    "@datadog/browser-logs": "npm:^7.22.0"
     "@dnd-kit/modifiers": "npm:^9.0.0"
     "@gamepark/avataaars": "npm:^3.0.0"
-    "@gamepark/react-client": "npm:^7.10.6"
-    "@trpc/client": "npm:^11.36.1"
-    "@trpc/server": "npm:^11.36.1"
+    "@gamepark/react-client": "npm:^7.11.0"
+    "@trpc/client": "npm:^11.37.2"
+    "@trpc/server": "npm:^11.37.2"
     dayjs: "npm:^1.11.23"
     fscreen: "npm:^1.2.0"
-    i18next-http-backend: "npm:^4.1.2"
+    i18next-http-backend: "npm:^4.1.3"
     i18next-icu: "npm:^2.7.1"
-    immer: "npm:^11.2.14"
-    intl-messageformat: "npm:^12.2.1"
+    immer: "npm:^11.2.26"
+    intl-messageformat: "npm:^13.0.0"
     nosleep.js: "npm:^0.12.0"
     react-infinite-scroll-component: "npm:^7.2.1"
     react-merge-refs: "npm:^3.0.2"
@@ -509,16 +509,16 @@ __metadata:
     react-i18next: 18.x
     react-redux: 9.x
     typescript: ">=5.7.2"
-  checksum: 10c0/c86fa91c05d43bd8fb7d59743e4daee372b4dde66171795dfab40a75f6d2b579417e8fc371420f37decfaf376f220dd3bee330290a5a5d8d4a4718e6e3c56eea
+  checksum: 10c0/ec6d71ca0e98ade58a0ef6e7ce6b69ef698d33b7c3b3c452c8b4acc33b7dc47ceb460020ac5e3411f97cd86b09910e22325b95f1112fd1f5cd90790c29f0a772
   languageName: node
   linkType: hard
 
-"@gamepark/rules-api@npm:~7.10.1":
-  version: 7.10.1
-  resolution: "@gamepark/rules-api@npm:7.10.1"
+"@gamepark/rules-api@npm:~7.11.0":
+  version: 7.11.0
+  resolution: "@gamepark/rules-api@npm:7.11.0"
   peerDependencies:
     es-toolkit: ^1.46.0
-  checksum: 10c0/fe0b4bd51cd0ee0bee79e346486c0172ef385c269c669a95545d5d8604e9891201c0ea633b37e77e835dc6e6144fe544ebacb5cc255172f7db1f136b6431cca7
+  checksum: 10c0/bd29279937bf9e451aff23d0dea9a2670c35555d933b43590714d12c49e8f8e87b3d55b294acd016c765874653a1ddaf3c054c2227101e6476ed39ad98cde6c4
   languageName: node
   linkType: hard
 
@@ -950,16 +950,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@reduxjs/toolkit@npm:^2.16.0":
-  version: 2.16.0
-  resolution: "@reduxjs/toolkit@npm:2.16.0"
+"@reduxjs/toolkit@npm:^2.17.0":
+  version: 2.17.0
+  resolution: "@reduxjs/toolkit@npm:2.17.0"
   dependencies:
     "@standard-schema/spec": "npm:^1.0.0"
     "@standard-schema/utils": "npm:^0.3.0"
-    immer: "npm:^11.2.14"
+    immer: "npm:^11.2.26"
     redux: "npm:^5.0.1"
     redux-thunk: "npm:^3.1.0"
-    reselect: "npm:^5.1.0"
+    reselect: "npm:^5.4.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.9.0 || ^17.0.0 || ^18 || ^19
@@ -971,7 +971,7 @@ __metadata:
       optional: true
     react-redux:
       optional: true
-  checksum: 10c0/17b410048ffd4c84ff20639512e701d6cc8e9f5e9d7637411c8d1f2d24918a82c0f01ebb6697edcd704b1a143fdd1073d41635b42c22fe5c2022ddbba841de3b
+  checksum: 10c0/d19634853c3acd9a1dca163288d3930beeac2536479e4fb1690c0ea44a80222fe40b30dd431940f78789f48af9d5ca00b9dc01c2bcaa0d19cd28069016dd18f8
   languageName: node
   linkType: hard
 
@@ -1278,54 +1278,54 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/query-core@npm:5.108.5":
-  version: 5.108.5
-  resolution: "@tanstack/query-core@npm:5.108.5"
-  checksum: 10c0/0f2f30de2d4bd3c37dbecb8b16e409db83e7427f6646abe7ffe4e5645f8932a9248538b3551813c206bc8edd580e0a7135f4845f1821311a15e91cbad0da9d44
+"@tanstack/query-core@npm:5.109.0":
+  version: 5.109.0
+  resolution: "@tanstack/query-core@npm:5.109.0"
+  checksum: 10c0/5b1433f0b837a6612ddae46ce426b4471b06113381118d55e8b91909a07e640c6495c476fe1e1de9804e57d55e5a4a19e6c6f8b8322f82cd04ffad03e1d363c7
   languageName: node
   linkType: hard
 
-"@tanstack/react-query@npm:^5.108.4":
-  version: 5.108.5
-  resolution: "@tanstack/react-query@npm:5.108.5"
+"@tanstack/react-query@npm:^5.109.0":
+  version: 5.109.0
+  resolution: "@tanstack/react-query@npm:5.109.0"
   dependencies:
-    "@tanstack/query-core": "npm:5.108.5"
+    "@tanstack/query-core": "npm:5.109.0"
   peerDependencies:
     "@types/react": ^18 || ^19
     react: ^18 || ^19
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/2b8c9cd37369074fe7bc1448053f2b7f229d11a6522a74fabfa96156c067aeafaf41333a4cb95dc973e0bc0da38cf448d839e5b047364e9f6c927b523f3a199a
+  checksum: 10c0/6f092046efeefa83bca65c0c0b743d91d1651d6097f807dd07603c6cba6e4614ec85f257c4a35784bd28745f17eac6fb1e4d369a94fb6d0c0f0d7d3352edc89c
   languageName: node
   linkType: hard
 
-"@trpc/client@npm:^11.35.1, @trpc/client@npm:^11.36.1":
-  version: 11.36.5
-  resolution: "@trpc/client@npm:11.36.5"
+"@trpc/client@npm:^11.37.2":
+  version: 11.37.2
+  resolution: "@trpc/client@npm:11.37.2"
   peerDependencies:
-    "@trpc/server": 11.36.5
+    "@trpc/server": 11.37.2
     typescript: ">=5.7.2"
-  checksum: 10c0/b6b0d7dac6ef8d472a8ad787f4c9b9bacafba93f28b2834116b2464d73f093700c2a5d87cfad0da6d884099c60d5323c3d8c74590bb37957cb4e9abf7985cfff
+  checksum: 10c0/500305c683069221e7bb3154afe84a700441681d8c69699017abf6a467b55f87359d2a01a92f3f6024f107828f346ad44ffd43afa942ea5505bd3a1290d58973
   languageName: node
   linkType: hard
 
-"@trpc/react-query@npm:^11.35.1":
-  version: 11.36.5
-  resolution: "@trpc/react-query@npm:11.36.5"
+"@trpc/react-query@npm:^11.37.2":
+  version: 11.37.2
+  resolution: "@trpc/react-query@npm:11.37.2"
   peerDependencies:
     "@tanstack/react-query": ^5.80.3
-    "@trpc/client": 11.36.5
-    "@trpc/server": 11.36.5
+    "@trpc/client": 11.37.2
+    "@trpc/server": 11.37.2
     react: ">=18.2.0"
     typescript: ">=5.7.2"
-  checksum: 10c0/6621921efcb75df65e13058cbb787701c69eb493d50e8b8c2418edb59302c3a22dec29a2f1d0f46e60a178d5e746e514d599a7b277198c4f2e69cc7e221f0e6f
+  checksum: 10c0/dfeae379cbad866bddbda500314c3de90962a643ac3f8bb167f8383926c515f4cf5776db5b3205b284afff9b54880d453644ef654cdcc597a85e6129d9cf3eea
   languageName: node
   linkType: hard
 
-"@trpc/server@npm:^11.35.1, @trpc/server@npm:^11.36.1":
-  version: 11.36.5
-  resolution: "@trpc/server@npm:11.36.5"
+"@trpc/server@npm:^11.37.2":
+  version: 11.37.2
+  resolution: "@trpc/server@npm:11.37.2"
   peerDependencies:
     "@types/aws-lambda": "*"
     "@types/express": "*"
@@ -1344,7 +1344,7 @@ __metadata:
       optional: true
     next:
       optional: true
-  checksum: 10c0/da486ae8285776dc429e5302f6a2cbd67f8e071a40afebaeb06b30d1ea88323790062c41fb21a3d0ad8b48812cad0de7d2f1c8020faa87805950364159b96493
+  checksum: 10c0/632d91bead67e9fc569b13805fbf994a8b11c4612836878706f5cc8892b5f120f00dfe72da97a94c905a01056eb61bc749d38c877cc4d0b96afd2cbcb20d3450
   languageName: node
   linkType: hard
 
@@ -2055,10 +2055,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next-http-backend@npm:^4.1.2":
-  version: 4.1.2
-  resolution: "i18next-http-backend@npm:4.1.2"
-  checksum: 10c0/a7323c3661d1b7fe2831f6d1fb2d6ec0bc5a16dfb2ee949fcdcca1a86b6304cbc425af79cae567ff83f90a5d02aff733932f6dcf936ba6bc1a2a2858fa19e2c5
+"i18next-http-backend@npm:^4.1.3":
+  version: 4.1.3
+  resolution: "i18next-http-backend@npm:4.1.3"
+  checksum: 10c0/60e7a102b130469e7112477bdb4bcc4db1d4a265022219f3acfd2d4bdf1dfb5fa0d334ac9a6c66be83cffd5e5cfc509b810e2bb0caedf6365d0080dbc02647b0
   languageName: node
   linkType: hard
 
@@ -2090,10 +2090,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"immer@npm:^11.2.14":
-  version: 11.2.14
-  resolution: "immer@npm:11.2.14"
-  checksum: 10c0/c9db7a7662ae3843f6b494783496b1d1888c3865c74773ce3f9f8a84a56a322b9b1539ffd99e647c9be64d0801f01c00226bc8118a31b336b43710c4e41b2751
+"immer@npm:^11.2.26":
+  version: 11.2.26
+  resolution: "immer@npm:11.2.26"
+  checksum: 10c0/9d4d04d2ad252b18b4ad39411193ee0c37bd06858a04d201778b913bfd78942eff9bc18f7e33b6fba98f276c69f0d0f567f7be9895934ea3ed6b57c6968d9bbd
   languageName: node
   linkType: hard
 
@@ -2114,13 +2114,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"intl-messageformat@npm:^12.2.1":
-  version: 12.2.1
-  resolution: "intl-messageformat@npm:12.2.1"
+"intl-messageformat@npm:^13.0.0":
+  version: 13.0.0
+  resolution: "intl-messageformat@npm:13.0.0"
   dependencies:
     "@formatjs/fast-memoize": "npm:3.1.8"
     "@formatjs/icu-messageformat-parser": "npm:3.5.23"
-  checksum: 10c0/c326552ddcf219d6a0da763bfc049dcb1c64d40532dc9f6bbaf331c5ec011cf18f04c6e6210cf6cdfb7d9afa8fe5fa90b42321e61b3465c5ed54112ffbdfcb6c
+  checksum: 10c0/a3c5598217469392c0f720c18d0d8ace18730f9b2853393af1315cc5837738e9bf39bcf75f3981cc8e4fb704421bd0750385af088ac5b176c29f5d0632150aad
   languageName: node
   linkType: hard
 
@@ -2768,10 +2768,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"reselect@npm:^5.1.0":
-  version: 5.3.0
-  resolution: "reselect@npm:5.3.0"
-  checksum: 10c0/c79728e4f315152bfb2d82456d35075b705392d9e72c485d7d9b1061bd80af628416216d80f02a42f24dbb24d738aec7fec45806930aaa1d17c32e9875fa1bd6
+"reselect@npm:^5.4.0":
+  version: 5.4.0
+  resolution: "reselect@npm:5.4.0"
+  checksum: 10c0/c8d59ef38b9a8c6a75cd18122b172d6d267b22501a4098b8d3469318fa551081fc8f875bc415e33b405cbca727d32fbe5aab4410546e17308a63862abc53746b
   languageName: node
   linkType: hard
 
